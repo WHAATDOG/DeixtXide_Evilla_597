@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:modelhandler/controller/chat_controller.dart';
 import 'package:modelhandler/model/student_model.dart';
 import 'package:modelhandler/screen/product_screen.dart';
 import 'package:modelhandler/screen/student_screen.dart';
@@ -39,7 +40,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const StudentPage(),
+      home: const ChatPage(username: "Ramon",),
     );
   }
 }
